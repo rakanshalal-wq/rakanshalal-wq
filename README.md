@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=700&size=32&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=Rakan+Shalal;Founder+%26+Product+Builder;Building+Rattl%2C+Matin+and+AI+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=700&size=32&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=Rakan+Shalal;Founder+of+QS+CODE;Building+QS+CODE%2C+Rattl+and+Matin" alt="Typing SVG" />
 
 <h1>مرحبًا، أنا راكان شلال</h1>
 
@@ -73,6 +73,34 @@
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<h2 align="right">QS CODE — منصة سعودية لفحص ومراقبة الأنظمة</h2>
+
+<div align="right">
+
+<a href="https://qscode.ink"><b>QS CODE</b></a> منصة سعودية أسستها لفحص الكود والمواقع والأنظمة ومراقبتها: تكشف الثغرات الأمنية، والمفاتيح المكشوفة، والمكتبات القديمة، وإعدادات الخوادم، وتعطي مؤشرات الجاهزية لنظام حماية البيانات الشخصية، بتقرير عربي واضح.
+
+- <a href="https://qscode.ink/scan">فحص الكود والمواقع والأنظمة</a>
+- <a href="https://qscode.ink/code-scan">فحص الكود واختبار الأكواد وتدقيقها</a>
+- <a href="https://qscode.ink/website-scan">فحص الموقع واختبار أمانه وسرعته</a>
+- <a href="https://qscode.ink/system-scan">فحص الأنظمة والتطبيقات</a>
+- <a href="https://qscode.ink/security-scan">فحص الثغرات الأمنية والاختبار الأمني</a>
+- <a href="https://qscode.ink/personal-data-scan">فحص حماية البيانات الشخصية (PDPL)</a>
+
+</div>
+
+<div align="left">
+
+<b>QS CODE</b> is a Saudi platform for scanning and monitoring code, websites and systems:
+<a href="https://qscode.ink/en/code-scan">code scanning &amp; code audit</a> ·
+<a href="https://qscode.ink/en/website-scan">website security test</a> ·
+<a href="https://qscode.ink/en/system-scan">system &amp; application testing</a> ·
+<a href="https://qscode.ink/en/security-scan">vulnerability scan</a> ·
+<a href="https://qscode.ink/en/personal-data-scan">PDPL check</a>
 
 </div>
 
